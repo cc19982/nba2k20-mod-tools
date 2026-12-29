@@ -1,1 +1,1 @@
-# nba2k20-mod-tools
+Android mod utilities for NBA 2K20. Face pack management, roster conversion, camera presets, save backup and restore. Maintained actively with regular releases. MIT License.# nba2k20-mod-tools
